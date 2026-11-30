@@ -1,0 +1,12 @@
+# Generated monitoring logs
+logs/*.log
+
+# Backup files
+*.backup
+
+# Temporary files
+*.tmp
+
+# Editor files
+.vscode/
+.idea/
