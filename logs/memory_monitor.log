@@ -1,0 +1,39 @@
+======================================================
+             LINUX MEMORY HEALTH REPORT
+======================================================
+Hostname          : Aditya
+Date & Time       : 2026-11-30 20:01:58
+Total Memory      : 1732 MB
+Used Memory       : 1323 MB
+Available Memory  : 408 MB
+Memory Usage      : 76.39%
+Warning Limit     : 70%
+Critical Limit    : 90%
+Status            : WARNING
+======================================================
+======================================================
+             LINUX MEMORY HEALTH REPORT
+======================================================
+Hostname          : Aditya
+Date & Time       : 2026-11-30 20:02:33
+Total Memory      : 1732 MB
+Used Memory       : 1324 MB
+Available Memory  : 407 MB
+Memory Usage      : 76.46%
+Warning Limit     : 70%
+Critical Limit    : 90%
+Status            : WARNING
+======================================================
+======================================================
+             LINUX MEMORY HEALTH REPORT
+======================================================
+Hostname          : Aditya
+Date & Time       : 2026-11-30 20:02:35
+Total Memory      : 1732 MB
+Used Memory       : 1324 MB
+Available Memory  : 407 MB
+Memory Usage      : 76.46%
+Warning Limit     : 70%
+Critical Limit    : 90%
+Status            : WARNING
+======================================================
